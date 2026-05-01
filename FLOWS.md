@@ -121,3 +121,8 @@ B. Exploring the Probability Pack
 
 Made by: Sonic Faction, included free with Suite
 Install it together: everyone opens Packs in the browser, downloads Probability Pack
+
+
+[Music as a Process](https://pub.ecc.xyz/PUBLISH/Music+as+(Composition+Course)/Music+as+a+Process)
+
+[Music as a Pattern](https://pub.ecc.xyz/PUBLISH/Music+as+(Composition+Course)/Music+as+a+Pattern)
